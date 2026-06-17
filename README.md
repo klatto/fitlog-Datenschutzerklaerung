@@ -1,0 +1,2 @@
+# fitlog-Datenschutzerkl-rung
+Datenschutzerklärung
