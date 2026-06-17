@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Datenschutzerklärung für die App FitLog von Ko Software mit Angaben zur lokalen Speicherung und zur geprüften Datenverarbeitung."
+    >
+    <meta name="theme-color" content="#113a5d">
+    <title>FitLog - Datenschutzerklärung</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+    <div class="site-shell">
+      <header class="topbar" aria-label="Seitennavigation">
+        <div class="brand">
+          <strong>FitLog</strong>
+          <span>Datenschutzerklärung</span>
+        </div>
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a href="index.html">Startseite</a>
+          <a href="datenschutz.html" aria-current="page">Datenschutzerklärung</a>
+          <a href="impressum.html">Impressum</a>
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="hero">
+          <div class="meta-row">
+            <span class="badge">Stand: 17.06.2026</span>
+            <span class="badge">Version für GitHub Pages</span>
+          </div>
+          <h1>Datenschutzerklärung für FitLog</h1>
+          <p>
+            Diese Datenschutzerklärung informiert darüber, welche Daten die App
+            FitLog nach dem geprüften Quellcode verarbeitet, wie diese Daten
+            gespeichert werden und welche Rechte Nutzerinnen und Nutzer haben.
+          </p>
+        </section>
+
+        <section class="grid">
+          <article class="card">
+            <h2>Verantwortlicher und Zweck</h2>
+            <table class="table">
+              <tr>
+                <th>Verantwortlicher</th>
+                <td>Ko Software</td>
+              </tr>
+              <tr>
+                <th>Verantwortliche Person</th>
+                <td>Klausio</td>
+              </tr>
+              <tr>
+                <th>E-Mail</th>
+                <td><a href="mailto:ko.software.007@gmail.com">ko.software.007@gmail.com</a></td>
+              </tr>
+              <tr>
+                <th>Postanschrift</th>
+                <td><a href="mailto:ko.software.007@gmail.com">ko.software.007@gmail.com</a></td>
+              </tr>
+            </table>
+            <p>
+              FitLog ist eine Offline-App für Web und Android mit Android-
+              Home-Screen-Widget. Sie dient der Verwaltung von Aufgaben und
+              Trainingseinträgen sowie der Dokumentation von Gewicht, Sätzen,
+              Wiederholungen, Zeitdauer und Trainingsverlauf.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Daten und Speicherung</h2>
+            <p>
+              FitLog verarbeitet nur Daten, die für die App-Funktionen
+              erforderlich sind. Ein Benutzerkonto, eine Anmeldung und eine
+              serverseitige Synchronisation sind im geprüften Code nicht
+              vorhanden.
+            </p>
+            <p>
+              Lokal gespeichert werden Übungs- und Aufgabendaten mit Bezeichnung,
+              ID, Tags und Status, Trainingsverlauf, Gewicht, Wiederholungen,
+              Sätze, Zeitdauer, Satzdetails, Einstellungen wie Gewichtsschritt
+              und Tracking-Modus sowie importierte oder exportierte JSON-Daten.
+            </p>
+            <p>
+              Das sind Fitness- und Trainingsdaten; Ernährungsdaten werden im
+              geprüften Code nicht verarbeitet.
+            </p>
+            <p>
+              Die Daten bleiben auf dem Gerät oder im Browser. Unter Android
+              erfolgt die Speicherung über <code>SharedPreferences</code>, im Web
+              über die lokale Browser-Speicherung des verwendeten Flutter-
+              Plugins. Das Android-Widget nutzt dieselben lokal gespeicherten
+              Daten.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Übertragung und Drittanbieter</h2>
+            <p>
+              Eine automatische Übertragung an Server, Cloud oder externe
+              Dienste findet nicht statt. FitLog überträgt Daten auch nicht an
+              einen eigenen Server.
+            </p>
+            <p>
+              Nur beim manuellen Export oder Import von JSON-Dateien werden
+              Daten auf Wunsch des Nutzers über das Betriebssystem in eine lokale
+              Datei geschrieben oder aus einer lokalen Datei gelesen.
+            </p>
+            <p>
+              Im geprüften Repository wurden keine Hinweise auf Kamera-, Mikrofon-
+              , Standort-, Kontakt- oder Speicherberechtigungen gefunden. Ebenfalls
+              nicht gefunden wurden Firebase, Google Analytics, Crashlytics,
+              AdMob oder andere Analyse-, Diagnose- oder Werbedienste.
+            </p>
+            <p>
+              In der Manifest-Datei steht <code>android:allowBackup="true"</code>.
+              Eine darüber hinausgehende Kontosynchronisation ist im Quellcode
+              nicht zu erkennen.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Rechtsgrundlagen, Löschung und Export</h2>
+            <p>
+              Soweit personenbezogene Daten im Rahmen der lokalen App-Funktionen
+              verarbeitet werden, erfolgt dies auf Grundlage von Art. 6 Abs. 1
+              lit. b DSGVO zur Bereitstellung der gewünschten Funktionen. Soweit
+              zusätzlich ein berechtigtes Interesse anzunehmen ist, stützt sich
+              die Verarbeitung auf Art. 6 Abs. 1 lit. f DSGVO.
+            </p>
+            <p>
+              Die Daten werden gespeichert, bis sie gelöscht werden. Einzelne
+              Aufgaben können in der App entfernt werden; darüber hinaus lassen
+              sich lokale App-Daten über Gerätefunktionen oder durch
+              Deinstallation löschen. Exportierte JSON-Dateien bleiben davon
+              unberührt.
+            </p>
+            <p>
+              FitLog bietet einen manuellen JSON-Export und -Import. Das
+              Betriebssystem kann separate Gerätesicherungen erstellen; das wird
+              im App-Code nicht näher gesteuert.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Rechte, Kinder, Sicherheit und Änderungen</h2>
+            <p>
+              Nutzer haben Auskunfts-, Berichtigungs-, Löschungs-, Einschränkungs-
+              und Widerspruchsrechte sowie das Recht auf Beschwerde bei einer
+              Datenschutzaufsichtsbehörde. FitLog richtet sich nicht speziell an
+              Kinder.
+            </p>
+            <p>
+              Die Datenverarbeitung findet lokal statt; externe Analyse- oder
+              Werbedienste sind nicht eingebunden.
+            </p>
+            <p>
+              Diese Datenschutzerklärung kann bei Änderungen der App oder der
+              Rechtslage angepasst werden. Stand der Fassung: 17.06.2026.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2>Kontaktmöglichkeit bei Datenschutzfragen</h2>
+            <p>
+              Bei Fragen zum Datenschutz wenden Sie sich bitte per E-Mail an
+              <a href="mailto:ko.software.007@gmail.com">ko.software.007@gmail.com</a>.
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+          <a href="index.html">Startseite</a> ·
+          <a href="impressum.html">Impressum</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
